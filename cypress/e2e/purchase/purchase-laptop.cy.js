@@ -6,9 +6,9 @@
     const cardMonth = Cypress.env('cardMonth');
     const cardYear = Cypress.env('cardYear');
   
-    beforeEach(() => {
+    before(() => {
       cy.visit('/');
-      cy.login(username, password); // login before each test
+      cy.login(username, password); 
     });
   
     it('should add a laptop to the cart and complete purchase', () => {
